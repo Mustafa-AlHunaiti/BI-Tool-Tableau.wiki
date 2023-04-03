@@ -5,5 +5,5 @@
 
 ### Choose the database and tables you want to use 
 ![alt text](https://github.com/Mustafa-AlHunaiti/BI-Tableau-tool/blob/f63ebb914c2ae8d40a3947a3216123b0320d1f62/Tableau-Image/3.png?raw=true)
-### Drag-drop the tables you want to use in canvas  
+### Drag-drop the tables you want to use in the canvas  
 ![alt text](https://github.com/Mustafa-AlHunaiti/BI-Tableau-tool/blob/9147a1e4b4fcbeb49987720aa4cd3bb5de68250a/Tableau-Image/4.png?raw=true)
